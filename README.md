@@ -29,8 +29,3 @@ Icons with duplicate names within the same folder are disambiguated with a `_1`,
 2. For each icon, reads the `.pxicon` metadata to get the icon's name
 3. Parses the resource fork of the `.pxicon` file to extract the raw icns payload
 4. Writes the payload as a `.icns` file into the appropriate output subfolder
-
-## Contributors
-
-- Scott Barton
-- [Claude](https://claude.ai) (Anthropic)
